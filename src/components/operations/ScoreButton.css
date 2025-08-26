@@ -1,0 +1,21 @@
+
+
+ .incrementButton {
+  padding: 12px 35px;
+  background: linear-gradient(45deg, blueviolet, deeppink);
+  margin: 10px;
+  font-size: 22px;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  transition: 0.4s ease;
+}
+
+.incrementButton:hover {
+  background: linear-gradient(45deg, deeppink, blueviolet);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.7);
+}
+
+
+
